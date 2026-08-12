@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DynamicSidebar.Api/DynamicSidebar.Api.csproj" />
+  <Project Path="DynamicSidebar.Application/DynamicSidebar.Application.csproj" />
+  <Project Path="DynamicSidebar.Domain/DynamicSidebar.Domain.csproj" />
+  <Project Path="DynamicSidebar.Infrastructure/DynamicSidebar.Infrastructure.csproj" />
+  <Project Path="DynamicSidebar.Shared/DynamicSidebar.Shared.csproj" />
+</Solution>

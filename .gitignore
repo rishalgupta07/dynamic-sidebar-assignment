@@ -1,0 +1,66 @@
+# ──────────────────────────────────────────────
+# .NET
+# ──────────────────────────────────────────────
+bin/
+obj/
+*.user
+.vs/
+*.suo
+*.userosscache
+*.sln.docstates
+*.swp
+*.tmp
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Rider / VS
+.idea/
+*.DotSettings.user
+.vscode/
+
+# ──────────────────────────────────────────────
+# ASP.NET / Secrets
+# ──────────────────────────────────────────────
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+secrets.json
+*.pfx
+
+# ──────────────────────────────────────────────
+# Node / Next.js
+# ──────────────────────────────────────────────
+node_modules/
+.next/
+out/
+dist/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ──────────────────────────────────────────────
+# OS
+# ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
